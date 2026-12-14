@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SiayFinans — Destek ve Resmi Bilgi</title>
+  <meta name="description" content="SiayFinans Holding ve İşletme Finansal Kontrol Platformu resmi destek, gizlilik politikası ve kullanım koşulları sayfası.">
+  <meta name="theme-color" content="#161920">
+  <link rel="icon" type="image/png" href="assets/siay-icon.png">
+  <link rel="apple-touch-icon" href="assets/siay-icon.png">
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --dark: #161920;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #e7783f;
+      --indigo: #4f46e5;
+      --emerald: #059669;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    header {
+      background: var(--dark);
+      color: #f4f2ec;
+      padding: 20px 24px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .nav {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #f4f2ec;
+    }
+    .brand img {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+    }
+    .brand-title { font-weight: 700; font-size: 1.15rem; letter-spacing: -0.02em; }
+    .brand-sub { font-size: 0.78rem; color: #94a3b8; display: block; }
+    .nav-links { display: flex; gap: 20px; flex-wrap: wrap; }
+    .nav-links a {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .nav-links a:hover, .nav-links a.active { color: #ffffff; }
+    .hero {
+      background: linear-gradient(135deg, #161920 0%, #1e2433 100%);
+      color: #f8fafc;
+      padding: 56px 24px 64px;
+    }
+    .hero-inner {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(231, 120, 63, 0.16);
+      color: #fda374;
+      border: 1px solid rgba(231, 120, 63, 0.35);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      line-height: 1.2;
+      margin-bottom: 14px;
+      letter-spacing: -0.02em;
+    }
+    .hero p {
+      max-width: 680px;
+      color: #cbd5e1;
+      font-size: 1.05rem;
+    }
+    main {
+      max-width: 960px;
+      margin: -28px auto 64px;
+      padding: 0 24px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      margin-bottom: 28px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+    }
+    .card h2 {
+      font-size: 1.12rem;
+      margin-bottom: 8px;
+      color: var(--ink);
+    }
+    .card p {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      margin-bottom: 24px;
+    }
+    .section h2 {
+      font-size: 1.25rem;
+      margin-bottom: 12px;
+    }
+    .section p, .section li {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    .section ul { padding-left: 20px; margin-top: 8px; }
+    .section li { margin-bottom: 6px; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 9px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+    .btn-primary { background: var(--dark); color: #ffffff; }
+    .btn-outline { background: #f1f5f9; color: var(--ink); border: 1px solid var(--border); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 24px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    footer a { color: var(--ink); text-decoration: none; font-weight: 500; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="./">
+        <img src="assets/siay-icon.png" alt="SiayFinans Logo">
+        <span>
+          <span class="brand-title">SiayFinans</span>
+          <span class="brand-sub">Finans &amp; Holding Suite</span>
+        </span>
+      </a>
+      <nav class="nav-links">
+        <a class="active" href="./">Destek</a>
+        <a href="gizlilik-politikasi.html">Gizlilik Politikası</a>
+        <a href="kullanim-kosullari.html">Kullanım Koşulları</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="badge">Resmi Destek &amp; Bilgilendirme</span>
+      <h1>Holding ve İşletme Finans Yönetimi</h1>
+      <p>SiayFinans; grup şirketleri, restoran/kafe işletmeleri, günlük kasa defteri, USAR kâr-zarar raporlaması, 320 tedarikçi carileri ve çek/ödeme takvimini tek merkezden yöneten kurumsal finans platformudur.</p>
+    </div>
+  </section>
+
+  <main>
+    <div class="grid">
+      <div class="card">
+        <h2>Günlük Gelir &amp; Gider Defteri</h2>
+        <p>Nakit, POS, EFT/Havale ve çek kalemlerini günlük özet ve satır bazlı detaylarla anlık takip edin.</p>
+      </div>
+      <div class="card">
+        <h2>USAR Kâr-Zarar &amp; Holding</h2>
+        <p>FAVÖK, Prime Cost, ortak sermaye dengesi ve işletme bazlı konsolide kârlılık analizlerini görüntüleyin.</p>
+      </div>
+      <div class="card">
+        <h2>320 Cari &amp; Ödeme Takvimi</h2>
+        <p>Tedarikçi bakiyeleri, e-Fatura kayıtları, çek vadeleri ve yaklaşan nakit çıkışlarını tek ekranda yönetin.</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <h2>Teknik Destek &amp; İletişim</h2>
+      <p>SiayFinans mobil ve web uygulamaları hakkında hesap erişimi, teknik destek, veri silme talebi veya KVKK başvurularınız için aşağıdaki resmi kanallardan bize ulaşabilirsiniz:</p>
+      <ul>
+        <li><strong>İşletmeci Kuruluş:</strong> SİAY Group Danışmanlık Ticaret Limited Şirketi</li>
+        <li><strong>Destek ve Gizlilik E-postası:</strong> <a href="mailto:info@siaygroup.com">info@siaygroup.com</a></li>
+        <li><strong>Yanıt Süresi:</strong> İş günlerinde en geç 24 saat içinde dönüş sağlanır.</li>
+      </ul>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="gizlilik-politikasi.html">Gizlilik Politikası &amp; KVKK</a>
+        <a class="btn btn-outline" href="kullanim-kosullari.html">Kullanım Koşulları</a>
+        <a class="btn btn-outline" href="mailto:info@siaygroup.com?subject=SiayFinans%20Destek%20Talebi">E-posta Gönder</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Support Summary (English)</h2>
+      <p><strong>SiayFinans</strong> is an enterprise and family-group financial ledger application developed by <strong>SİAY Group Danışmanlık Ticaret Limited Şirketi</strong>. Access is limited to authorized group members. For technical support, account assistance, or data deletion requests, please contact <a href="mailto:info@siaygroup.com">info@siaygroup.com</a> or read our <a href="gizlilik-politikasi.html">Privacy Policy</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 SİAY Group Danışmanlık Ticaret Limited Şirketi. Tüm hakları saklıdır. &middot; <a href="gizlilik-politikasi.html">Gizlilik Politikası</a> &middot; <a href="kullanim-kosullari.html">Kullanım Koşulları</a></p>
+  </footer>
+</body>
+</html>
